@@ -1,0 +1,15 @@
+:root {
+  --charcoal: #19140f;
+  --ember: #e6572c;
+  --gold: #c99a3d;
+  --cream: #f4ede1;
+}
+body {
+  font-family: "Work Sans", sans-serif;
+  background: var(--cream);
+  color: var(--charcoal);
+  margin: 0;
+}
+h1 {
+  font-family: "Fraunces", serif;
+}

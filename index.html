@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Restaurant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;1,500&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --charcoal: #19140f;
+      --ember: #e6572c;
+      --gold: #c99a3d;
+      --cream: #f4ede1;
+    }
+    body {
+      font-family: "Work Sans", sans-serif;
+      background: var(--cream);
+      color: var(--charcoal);
+      margin: 0;
+    }
+    h1 {
+      font-family: "Fraunces", serif;
+    }
+  </style>
+</head>
+<body>
+
+  <header style="
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=1200') center/cover no-repeat;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  ">
+  <div>
+    <h1 style="font-size: 3rem;">Welcome to Ember & Ash</h1>
+    <p style="font-size: 1.2rem;">A wood-fired restaurant experience</p>
+  </div>
+</header>
+<section style="padding: 60px 20px; text-align: center;">
+  <h2 style="font-family: 'Fraunces', serif; font-size: 2rem;">Popular Dishes</h2>
+  <p style="color: #888; margin-bottom: 40px;">A few favorites from our fire-cooked menu</p>
+
+  <div style="
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    ">
+
+    <div style="
+        width: 280px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+      "
+      onmouseover="this.style.transform='translateY(-10px)'"
+      onmouseout="this.style.transform='translateY(0)'">
+      <img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?q=80&w=600" style="width: 100%; height: 180px; object-fit: cover;">
+      <div style="padding: 20px;">
+        <h3>Charred Ribeye</h3>
+        <p style="color: #e6572c; font-weight: bold;">₹5S00</p>
+      </div>
+    </div>
+
+    <div style="
+        width: 280px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+      "
+      onmouseover="this.style.transform='translateY(-10px)'"
+      onmouseout="this.style.transform='translateY(0)'">
+      <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?q=80&w=600" style="width: 100%; height: 180px; object-fit: cover;">
+      <div style="padding: 20px;">
+        <h3>Samosa</h3>
+        <p style="color: #e6572c; font-weight: bold;">₹200</p>
+      </div>
+    </div>
+
+    <div style="
+        width: 280px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        overflow: hidden;
+        transition: transform 0.3s;
+      "
+      onmouseover="this.style.transform='translateY(-10px)'"
+      onmouseout="this.style.transform='translateY(0)'">
+      <img src="https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?q=80&w=600" style="width: 100%; height: 180px; object-fit: cover;">
+        <div style="padding: 20px;">
+        <h3>Spit-Fired Chicken</h3>
+        <p style="color: #e6572c; font-weight: bold;">₹600</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section style="
+    background: #19140f;
+    color: white;
+    padding: 60px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+  ">
+  <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=500"
+    style="width: 350px; border-radius: 16px;">
+
+  <div style="max-width: 400px;">
+    <h2 style="font-family: 'Fraunces', serif;">A Kitchen Built Around Fire</h2>
+    <p style="color: #d9cebb;">Ember & Ash opened in 2012 with one idea: cook everything over live coals. No shortcuts, no gas burners — just fire, hardwood, and good ingredients.</p>
+  </div>
+</section>
+<section style="padding: 60px 20px; text-align: center; background: #f4ede1;">
+  <h2 style="font-family: 'Fraunces', serif; font-size: 2rem;">What Guests Say</h2>
+
+  <div style="
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    ">
+
+    <div style="width: 280px; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.08);">
+      <p style="color: #333;">"The ribeye was the best I've had in this city. Deeply smoky, perfectly cooked."</p>
+      <p style="margin-top: 15px; font-weight: bold;">— Meera Kapoor</p>
+    </div>
+
+    <div style="width: 280px; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.08);">
+      <p style="color: #333;">"Every plate tastes like it just came off the coals. Amazing flavor."</p>
+      <p style="margin-top: 15px; font-weight: bold;">— Arjun Rao</p>
+    </div>
+
+    <div style="width: 280px; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.08);">
+      <p style="color: #333;">"Warm, smoky, unforgettable. The service matched the food."</p>
+      <p style="margin-top: 15px; font-weight: bold;">— Divya Shetty</p>
+    </div>
+
+  </div>
+</section>
+<section style="background: #241d17; color: white; padding: 60px 20px; text-align: center;">
+  <h2 style="font-family: 'Fraunces', serif;">Visit Us</h2>
+  <p style="color: #d9cebb;">📍 14 Coalhouse Lane, Udupi, Karnataka</p>
+  <p style="color: #d9cebb;">🕒 Tue–Sun, 5:00 PM – 11:30 PM</p>
+  <p style="color: #d9cebb;">☎ +91 98765 43210</p>
+</section>
+<footer style="background: #19140f; color: #8a7f70; text-align: center; padding: 30px; font-size: 0.9rem;">
+  © 2026 Ember & Ash. All rights reserved.
+</footer>
+</body>
+</html>
